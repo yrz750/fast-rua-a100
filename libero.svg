@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 886 312" role="img">
+<title>LIBERO outcomes on A100</title>
+<desc>One pair of rows per suite. Every cell represents a completed episode.</desc>
+<rect width="886" height="312" rx="14" fill="#f2f6fa"/>
+<g font-family="Arial, sans-serif" fill="#142e46">
+<text x="26" y="37" font-size="23" font-weight="700" fill="#142e46">LIBERO outcomes on A100</text>
+<text x="26" y="62" font-size="15" font-weight="400" fill="#142e46">Each column is a task within its suite. Top row = seed 0, bottom = seed 20.</text>
+<rect x="638" y="23" width="15" height="15" rx="3" fill="#15756e"/>
+<text x="659" y="36" font-size="15" font-weight="600" fill="#142e46">Success</text>
+<rect x="750" y="23" width="15" height="15" rx="3" fill="#aa4628"/>
+<text x="771" y="36" font-size="15" font-weight="600" fill="#142e46">Failure</text>
+<text x="198" y="93" font-size="14" font-weight="600" fill="#50647b">0</text>
+<text x="251" y="93" font-size="14" font-weight="600" fill="#50647b">1</text>
+<text x="304" y="93" font-size="14" font-weight="600" fill="#50647b">2</text>
+<text x="357" y="93" font-size="14" font-weight="600" fill="#50647b">3</text>
+<text x="410" y="93" font-size="14" font-weight="600" fill="#50647b">4</text>
+<text x="463" y="93" font-size="14" font-weight="600" fill="#50647b">5</text>
+<text x="516" y="93" font-size="14" font-weight="600" fill="#50647b">6</text>
+<text x="569" y="93" font-size="14" font-weight="600" fill="#50647b">7</text>
+<text x="622" y="93" font-size="14" font-weight="600" fill="#50647b">8</text>
+<text x="675" y="93" font-size="14" font-weight="600" fill="#50647b">9</text>
+<text x="745" y="93" font-size="14" font-weight="600" fill="#50647b">Successes</text>
+<text x="26" y="128" font-size="17" font-weight="600" fill="#142e46">Spatial</text>
+<text x="147" y="115" font-size="12" font-weight="400" fill="#50647b">0</text>
+<rect x="179" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="285" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="391" y="103" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M409 111h10" stroke="white" stroke-width="2"/>
+<rect x="444" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="103" width="46" height="16" rx="3" fill="#15756e"/>
+<text x="147" y="134" font-size="12" font-weight="400" fill="#50647b">20</text>
+<rect x="179" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="285" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="391" y="122" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M409 130h10" stroke="white" stroke-width="2"/>
+<rect x="444" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="122" width="46" height="16" rx="3" fill="#15756e"/>
+<text x="756" y="128" font-size="19" font-weight="700" fill="#142e46">18 / 20</text>
+<text x="26" y="178" font-size="17" font-weight="600" fill="#142e46">Object</text>
+<text x="147" y="165" font-size="12" font-weight="400" fill="#50647b">0</text>
+<rect x="179" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="285" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="391" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="444" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="153" width="46" height="16" rx="3" fill="#15756e"/>
+<text x="147" y="184" font-size="12" font-weight="400" fill="#50647b">20</text>
+<rect x="179" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="285" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="391" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="444" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="172" width="46" height="16" rx="3" fill="#15756e"/>
+<text x="756" y="178" font-size="19" font-weight="700" fill="#142e46">20 / 20</text>
+<text x="26" y="228" font-size="17" font-weight="600" fill="#142e46">Goal</text>
+<text x="147" y="215" font-size="12" font-weight="400" fill="#50647b">0</text>
+<rect x="179" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="285" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="203" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M356 211h10" stroke="white" stroke-width="2"/>
+<rect x="391" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="444" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="203" width="46" height="16" rx="3" fill="#15756e"/>
+<text x="147" y="234" font-size="12" font-weight="400" fill="#50647b">20</text>
+<rect x="179" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="285" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="222" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M356 230h10" stroke="white" stroke-width="2"/>
+<rect x="391" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="444" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="222" width="46" height="16" rx="3" fill="#15756e"/>
+<text x="756" y="228" font-size="19" font-weight="700" fill="#142e46">18 / 20</text>
+<text x="26" y="278" font-size="17" font-weight="600" fill="#142e46">LIBERO-10</text>
+<text x="147" y="265" font-size="12" font-weight="400" fill="#50647b">0</text>
+<rect x="179" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="285" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="253" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M356 261h10" stroke="white" stroke-width="2"/>
+<rect x="391" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="444" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="253" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="253" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M674 261h10" stroke="white" stroke-width="2"/>
+<text x="147" y="284" font-size="12" font-weight="400" fill="#50647b">20</text>
+<rect x="179" y="272" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="232" y="272" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M250 280h10" stroke="white" stroke-width="2"/>
+<rect x="285" y="272" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="338" y="272" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M356 280h10" stroke="white" stroke-width="2"/>
+<rect x="391" y="272" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="444" y="272" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="497" y="272" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="550" y="272" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="603" y="272" width="46" height="16" rx="3" fill="#15756e"/>
+<rect x="656" y="272" width="46" height="16" rx="3" fill="#aa4628"/>
+<path d="M674 280h10" stroke="white" stroke-width="2"/>
+<text x="756" y="278" font-size="19" font-weight="700" fill="#142e46">15 / 20</text>
+</g></svg>

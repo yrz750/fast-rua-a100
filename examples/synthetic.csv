@@ -1,0 +1,16 @@
+case,arm,start,success
+a,continue,s1,1
+a,intervene,s1,1
+b,continue,s2,1
+b,intervene,s2,0
+c,continue,s3,0
+c,intervene,s3,1
+d,continue,s4,0
+d,intervene,s4,0
+e,continue,s5,1
+e,intervene,s5,1
+f,continue,s6,1
+f,intervene,s6,1
+g,continue,s7,1
+g,intervene,s8,0
+h,intervene,s9,0
